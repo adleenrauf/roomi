@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roomi: Mobile Room Finder</title>
+    <link rel="stylesheet" href="./src/app.css">
+</head>
+
+<body>
+    <div class="finder-card-container" id="carousel-container">
+        <div class="filter-search-container">
+            <div class="search-box-wrapper" id="search-box-wrapper">
+                <svg class="search-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <input type="text" id="search-input" placeholder="Filter by tag or name..." aria-label="Search filter">
+            </div>
+        </div>
+
+        <div class="carousel-track" id="carousel-track"></div>
+
+        <button class="carousel-nav-btn carousel-prev" id="prev-btn" aria-label="Previous room">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+        </button>
+
+        <button class="carousel-nav-btn carousel-next" id="next-btn" aria-label="Next room">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </button>
+    </div>
+
+    <script src="./src/app.js" defer></script>
+</body>
+
+</html>
